@@ -8,6 +8,7 @@ description: >
 allowed-tools: Bash
 argument-hint: "query, e.g. 'BTC funding rate' or 'ETH 4h candles last week'"
 metadata: {"openclaw":{"requires":{"env":["OXARCHIVE_API_KEY"]},"primaryEnv":"OXARCHIVE_API_KEY"}}
+---
 
 # 0xArchive API Skill
 
