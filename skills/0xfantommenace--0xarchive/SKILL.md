@@ -8,7 +8,6 @@ description: >
 allowed-tools: Bash
 argument-hint: "query, e.g. 'BTC funding rate' or 'ETH 4h candles last week'"
 metadata: {"openclaw":{"requires":{"env":["OXARCHIVE_API_KEY"]},"primaryEnv":"OXARCHIVE_API_KEY"}}
----
 
 # 0xArchive API Skill
 
@@ -386,4 +385,3 @@ curl -s -H "x-api-key: $OXARCHIVE_API_KEY" \
 curl -s -H "x-api-key: $OXARCHIVE_API_KEY" \
   "https://api.0xarchive.io/v1/data-quality/coverage/hyperliquid/BTC" | jq '.'
 ```
-
