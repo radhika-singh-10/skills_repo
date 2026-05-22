@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "skill-audit-service": {
+      "source": "shinertx/skill-audit-service",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "d04184c07a790bbe66306c205b1bc2ea9be9a3b7fff87740da6e39cb60358cda"
+    }
+  }
+}

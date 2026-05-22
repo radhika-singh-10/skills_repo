@@ -1,0 +1,18 @@
+{
+  "service": "skill-audit",
+  "version": "0.1.0",
+  "pricing": {
+    "amount": "5",
+    "currency": "USDC",
+    "chain": "base",
+    "address": "0x5eCE886472627D4826682F7bb6c3490BE1a7221f"
+  },
+  "description": "Security audit for ClawHub/OpenClaw skills. Checks for malicious code, suspicious network calls, credential theft attempts.",
+  "delivery": {
+    "method": "moltbook_dm",
+    "fallback": "telegram"
+  },
+  "sla": {
+    "response_time_minutes": 30
+  }
+}
